@@ -1,0 +1,19 @@
+{
+  "name": "prompt-studio",
+  "version": "1.0.0",
+  "description": "AI-конструктор профессиональных промптов для Midjourney, Flux, GPT Image и других моделей",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve . -l 3000",
+    "dev": "npm start"
+  },
+  "keywords": [
+    "prompt",
+    "midjourney",
+    "flux",
+    "ai",
+    "generator"
+  ],
+  "author": "Anastasia",
+  "license": "MIT"
+}

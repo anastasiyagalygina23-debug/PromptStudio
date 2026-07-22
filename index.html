@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prompt Studio — AI-конструктор профессиональных промптов для Midjourney, Flux, GPT Image, Sora и Veo">
+    <title>Prompt Studio — AI Prompt Builder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/landing.css">
+</head>
+<body class="landing-page">
+    <div class="container">
+        <nav class="nav">
+            <a href="index.html" class="nav-logo gradient-text">Prompt Studio</a>
+            <div class="nav-links">
+                <a href="#features" class="btn btn-secondary btn-sm">Возможности</a>
+                <a href="app.html" class="btn btn-sm">Открыть конструктор</a>
+            </div>
+        </nav>
+
+        <section class="hero">
+            <span class="hero-badge">MVP · Без регистрации · Работает локально</span>
+            <h1 class="gradient-text">Создавайте промпты<br>как профессионал</h1>
+            <p>Конструктор промптов для генерации изображений и видео. Выберите стиль, свет, камеру — получите готовый промпт за секунды.</p>
+            <div class="hero-actions">
+                <a href="app.html" class="btn">Начать бесплатно</a>
+                <a href="#how-it-works" class="btn btn-outline">Как это работает</a>
+            </div>
+            <div class="hero-preview">
+                <div class="hero-preview-label">Пример сгенерированного промпта</div>
+                <p class="hero-preview-text" id="heroPreview"></p>
+            </div>
+        </section>
+
+        <section class="section" id="features">
+            <h2 class="section-title">Возможности</h2>
+            <p class="section-subtitle">Всё необходимое для создания детальных промптов — в одном интерфейсе</p>
+            <div class="features-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Генерация промптов</h3>
+                    <p>Собирайте профессиональные промпты из идеи, стиля, освещения, камеры и композиции.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>9+ нейросетей</h3>
+                    <p>Midjourney, Flux, GPT Image, Sora, Veo, Kling и другие — с параметрами под каждую модель.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h3>AI Improve</h3>
+                    <p>Улучшайте промпт одним кликом — добавляйте кинематографичность и детализацию.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Prompt Score</h3>
+                    <p>Оценка промпта по композиции, освещению, детализации и фотореализму.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">💾</div>
+                    <h3>История</h3>
+                    <p>Сохраняйте до 20 промптов локально в браузере — без аккаунта и сервера.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">📤</div>
+                    <h3>Экспорт</h3>
+                    <p>Копируйте в буфер обмена или скачивайте промпт как TXT-файл.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Поддерживаемые модели</h2>
+            <p class="section-subtitle">Промпты адаптируются под специфику каждой нейросети</p>
+            <div class="networks-strip">
+                <span class="network-tag">Midjourney</span>
+                <span class="network-tag">Flux</span>
+                <span class="network-tag">GPT Image</span>
+                <span class="network-tag">Nano Banana</span>
+                <span class="network-tag">Ideogram</span>
+                <span class="network-tag">Recraft</span>
+                <span class="network-tag">Sora</span>
+                <span class="network-tag">Veo</span>
+                <span class="network-tag">Kling</span>
+            </div>
+        </section>
+
+        <section class="section" id="how-it-works">
+            <h2 class="section-title">Как это работает</h2>
+            <p class="section-subtitle">Три простых шага до готового промпта</p>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Опишите идею</h3>
+                    <p>Введите сцену или объект, который хотите сгенерировать</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Настройте параметры</h3>
+                    <p>Выберите нейросеть, стиль, свет, камеру и композицию</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Скопируйте результат</h3>
+                    <p>Используйте промпт в Midjourney, Flux или любой другой модели</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="panel">
+                <h2 class="gradient-text">Готовы создать первый промпт?</h2>
+                <p>Откройте конструктор — регистрация не нужна, всё работает прямо в браузере</p>
+                <a href="app.html" class="btn">Перейти в конструктор →</a>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>Prompt Studio · Сделано для Анастасии · <a href="app.html">Конструктор</a></p>
+        </footer>
+    </div>
+    <script src="assets/js/landing.js"></script>
+</body>
+</html>
